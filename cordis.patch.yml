@@ -1,0 +1,15 @@
+# First-install defaults: the row stays active with empty values so
+# the Plugins configuration page is reachable. The provider denies public CF
+# authentication until the user completes the form.
+- insert:
+    - id: cloudflare-access-auth
+      name: 'dsh-cloudflare-access-login'
+      config:
+        teamName: ''
+        allowTokenFallback: true
+        audiences: []
+        allowedEmails: []
+        cfHosts: []
+        clockSkewSeconds: 30
+        jwksRefreshMs: 21600000
+        jwksTimeoutMs: 5000

@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Cloudflare Access authentication",
+    "description": "Adds Cloudflare Access as an additional DSH authentication path: an Access-admitted request with an allowed email enters as the DSH owner without the DSH token login page. Local and non-CF hosts still use the DSH token. Optional CF-only mode requires Access on configured CF hosts. Configure team name, audiences, emails, and CF hosts under Plugins. Cloudflare Tunnel, DNS, and the Access application remain externally managed.",
+    "detail": "docs/DETAIL.md"
+  }
+}

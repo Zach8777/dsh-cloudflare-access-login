@@ -1,0 +1,61 @@
+{
+  "name": "dsh-cloudflare-access-login",
+  "version": "0.1.0",
+  "license": "MIT",
+  "description": "Cloudflare Access authentication for DSH: an allowed Access identity enters as owner without the DSH token prompt; token login remains for local/non-CF hosts.",
+  "keywords": [
+    "dsh-plugin",
+    "deepseek-harness",
+    "cloudflare-access",
+    "authentication"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Zach8777/dsh-cloudflare-access-login.git"
+  },
+  "homepage": "https://github.com/Zach8777/dsh-cloudflare-access-login#readme",
+  "bugs": {
+    "url": "https://github.com/Zach8777/dsh-cloudflare-access-login/issues"
+  },
+  "type": "module",
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "config.js",
+    "jwt.js",
+    "jwks.js",
+    "sso-return.js",
+    "cf-only.js",
+    "client.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg",
+    "docs",
+    "README.md",
+    "README.zh-CN.md"
+  ],
+  "dependencies": {
+    "@deepseek-ai/schemastery": "~3.20.0-alpha.3"
+  },
+  "engines": {
+    "dsh": ">=0.2.3-alpha.2"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-plugin-manager",
+        "@deepseek-ai/dsh-client-ui-settings"
+      ]
+    }
+  }
+}

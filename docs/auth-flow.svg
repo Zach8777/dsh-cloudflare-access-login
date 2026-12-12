@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="360" viewBox="0 0 960 360" font-family="Arial, sans-serif" font-size="17" role="img" aria-labelledby="title desc">
+  <title id="title">Cloudflare Access login for DSH</title>
+  <desc id="desc">On a configured host, a valid Access JWT and an allowed email grant owner access.
+    Failed checks fall back to DSH authentication by default or block the request if fallback is off.
+    Local and other unconfigured hosts use normal DSH authentication.</desc>
+  <style>
+    @media (prefers-color-scheme: dark) {
+      [fill="#f7f9fc"] { fill: #111923; }
+      [fill="#ffffff"] { fill: #1b2738; }
+      [fill="#17263d"] { fill: #f0f5fc; }
+      [fill="#475b74"] { fill: #c0ccdc; }
+      [fill="#225cd1"] { fill: #8bb6ff; }
+      [fill="#087650"] { fill: #62e3ac; }
+      [fill="#e6f7ef"] { fill: #10362e; }
+      [fill="#b5323f"] { fill: #ff9ca4; }
+      [fill="#fff0f1"] { fill: #3c202b; }
+      [stroke="#ccd6e4"] { stroke: #41516a; }
+      [stroke="#637893"] { stroke: #93a7c3; }
+      [stroke="#225cd1"] { stroke: #8bb6ff; }
+      [stroke="#c4500a"] { stroke: #ffa562; }
+      [stroke="#087650"] { stroke: #62e3ac; }
+      [stroke="#b5323f"] { stroke: #ff9ca4; }
+    }
+  </style>
+  <rect width="960" height="360" rx="18" fill="#f7f9fc"/>
+
+  <g fill="none" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" stroke="#637893">
+    <path d="M280 68H356m-8-6 8 6-8 6"/>
+    <path d="M604 68H688m-8-6 8 6-8 6" stroke="#087650"/>
+    <path d="M480 112V148m-6-8 6 8 6-8"/>
+    <path d="M604 184H688m-8-6 8 6-8 6" stroke="#b5323f"/>
+    <path d="M480 220V292H688m-8-6 8 6-8 6" stroke="#225cd1"/>
+    <path d="M280 292H480"/>
+  </g>
+  <text fill="#475b74" font-size="16" font-weight="bold" text-anchor="middle" x="318" y="56">Tunnel</text>
+  <text font-size="16" font-weight="bold" text-anchor="middle" x="646" y="56" fill="#087650">Pass</text>
+  <text fill="#475b74" font-size="16" font-weight="bold" text-anchor="middle" x="510" y="135">Fail</text>
+  <text font-size="16" font-weight="bold" text-anchor="middle" x="646" y="172" fill="#b5323f">Off</text>
+  <text font-size="16" font-weight="bold" text-anchor="middle" x="543" y="263" fill="#225cd1">On (default)</text>
+
+  <rect fill="#ffffff" stroke-width="1.5" x="24" y="24" width="256" height="88" rx="13" stroke="#ccd6e4"/>
+  <path fill="none" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" stroke="#c4500a" d="M48 77a8 8 0 0 1-1-16 13 13 0 0 1 25 3 7 7 0 0 1 0 14H48Z"/>
+  <text fill="#17263d" font-size="20" font-weight="bold" x="90" y="63">Cloudflare Access</text>
+  <text fill="#475b74" x="90" y="87">Configured host</text>
+
+  <rect fill="#ffffff" stroke-width="1.5" x="356" y="24" width="248" height="88" rx="13" stroke="#225cd1"/>
+  <g fill="none" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" stroke="#225cd1">
+    <path d="M392 50l14 6v10q0 12-14 19-14-7-14-19V56Z"/>
+    <path d="M386 66l4 4 8-9"/>
+  </g>
+  <text fill="#17263d" font-size="20" font-weight="bold" x="420" y="63">Plugin checks</text>
+  <text fill="#475b74" x="420" y="87">JWT + email allowlist</text>
+
+  <rect x="688" y="24" width="248" height="88" rx="13" fill="#e6f7ef"/>
+  <g fill="none" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" stroke="#087650">
+    <circle cx="724" cy="68" r="15"/>
+    <path d="M717 68l5 5 9-10"/>
+  </g>
+  <text font-size="20" font-weight="bold" x="752" y="63" fill="#087650">DSH owner</text>
+  <text fill="#475b74" x="752" y="87">Skip token prompt</text>
+
+  <rect fill="#ffffff" stroke-width="1.5" x="356" y="148" width="248" height="72" rx="13" stroke="#ccd6e4"/>
+  <text fill="#17263d" font-size="20" font-weight="bold" x="480" y="191" text-anchor="middle">Token fallback?</text>
+  <rect x="688" y="148" width="248" height="72" rx="13" fill="#fff0f1"/>
+  <g fill="none" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" stroke="#b5323f">
+    <circle cx="724" cy="184" r="15"/>
+    <path d="M714 174l20 20"/>
+  </g>
+  <text font-size="20" font-weight="bold" x="752" y="191" fill="#b5323f">403 Forbidden</text>
+
+  <rect fill="#ffffff" stroke-width="1.5" x="24" y="248" width="256" height="88" rx="13" stroke="#ccd6e4"/>
+  <g fill="none" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" stroke="#637893">
+    <rect x="43" y="278" width="32" height="22" rx="3"/>
+    <path d="M59 300v6m-9 0h18"/>
+  </g>
+  <text fill="#17263d" font-size="20" font-weight="bold" x="90" y="287">Other hosts</text>
+  <text fill="#475b74" x="90" y="311">Including localhost</text>
+  <rect fill="#ffffff" stroke-width="1.5" x="688" y="248" width="248" height="88" rx="13" stroke="#225cd1"/>
+  <g fill="none" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" stroke="#225cd1">
+    <rect x="711" y="289" width="26" height="18" rx="4"/>
+    <path d="M716 289v-5a8 8 0 0 1 16 0v5m-8 7v4"/>
+  </g>
+  <text fill="#17263d" font-size="20" font-weight="bold" x="752" y="287">DSH login</text>
+  <text fill="#475b74" x="752" y="311">Token or remote</text>
+</svg>

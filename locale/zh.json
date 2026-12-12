@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Cloudflare Access 认证",
+    "description": "将 Cloudflare Access 接入为 DSH 的附加认证入口：Access 放行且 email 在 allowlist 中的请求会绕过 DSH token 登录页，直接以 DSH owner 进入。本机/非 CF host 仍使用 DSH token；可选的 CF-only 模式要求配置的 CF host 必须通过 Access。在 Plugins 下配置 team name、audience、email 与 CF host；Cloudflare Tunnel、DNS 与 Access 应用仍由外部管理。",
+    "detail": "docs/DETAIL.zh.md"
+  }
+}

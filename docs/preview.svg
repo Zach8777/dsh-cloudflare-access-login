@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="300" viewBox="0 0 640 300" role="img" aria-label="A Cloudflare Access identity taking a direct path into DSH, bypassing the token login card that remains available">
+  <defs>
+    <marker id="cf-arrow" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto">
+      <path d="M0 0L12 6L0 12z" fill="#2563eb"/>
+    </marker>
+    <marker id="token-arrow" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto">
+      <path d="M0 0L12 6L0 12z" fill="#94a3b8"/>
+    </marker>
+  </defs>
+
+  <path d="M70 190a20 20 0 0 1 3-39 27 27 0 0 1 52-7 18 18 0 0 1 9 34z" fill="#94a3b8"/>
+  <path d="M135 118l36 20v31c0 21-16 34-36 42-20-8-36-21-36-42v-31l36-20z" fill="#2563eb"/>
+  <path d="M120 168l10 10 20-23" fill="none" stroke="#ffffff" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <path d="M180 105C260 45 350 50 421 92" fill="none" stroke="#2563eb" stroke-width="4" stroke-linecap="round" marker-end="url(#cf-arrow)"/>
+
+  <rect x="270" y="160" width="100" height="86" rx="12" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+  <circle cx="320" cy="192" r="12" fill="#64748b"/>
+  <path d="M320 202v16" fill="none" stroke="#64748b" stroke-width="7" stroke-linecap="round"/>
+
+  <path d="M370 203H421" fill="none" stroke="#94a3b8" stroke-width="2.5" stroke-linecap="round" marker-end="url(#token-arrow)"/>
+
+  <rect x="430" y="50" width="176" height="200" rx="14" fill="#e2e8f0" stroke="#94a3b8" stroke-width="2"/>
+  <path d="M430 78h176" fill="none" stroke="#94a3b8" stroke-width="2"/>
+  <rect x="442" y="92" width="42" height="146" rx="8" fill="#cbd5e1"/>
+  <rect x="498" y="98" width="92" height="12" rx="6" fill="#64748b"/>
+  <rect x="498" y="128" width="92" height="22" rx="6" fill="#f8fafc" stroke="#cbd5e1"/>
+  <rect x="498" y="164" width="92" height="22" rx="6" fill="#f8fafc" stroke="#cbd5e1"/>
+  <rect x="498" y="200" width="92" height="22" rx="6" fill="#f8fafc" stroke="#cbd5e1"/>
+  <circle cx="511" cy="227" r="5" fill="#2563eb"/>
+  <rect x="523" y="223" width="56" height="8" rx="4" fill="#64748b"/>
+  <circle cx="512" cy="139" r="5" fill="#64748b"/>
+  <rect x="524" y="135" width="56" height="8" rx="4" fill="#94a3b8"/>
+  <circle cx="512" cy="175" r="5" fill="#64748b"/>
+  <rect x="524" y="171" width="56" height="8" rx="4" fill="#94a3b8"/>
+</svg>
