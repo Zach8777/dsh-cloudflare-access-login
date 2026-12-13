@@ -1,0 +1,57 @@
+name: Release
+
+on:
+  push:
+    tags: ['v*']
+
+permissions:
+  contents: read
+
+concurrency: npm-release
+
+jobs:
+  test:
+    if: github.event.created && !github.event.deleted
+    uses: ./.github/workflows/ci.yml
+
+  publish:
+    needs: test
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      id-token: write
+    outputs:
+      notes: ${{ steps.prepare.outputs.notes }}
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v7
+        with:
+          node-version: '24'
+      - name: Verify tag, changelog and npm package
+        id: prepare
+        run: node .github/scripts/release.mjs prepare
+      - name: Publish via npm trusted publishing
+        if: steps.prepare.outputs.published == 'false'
+        run: npm publish --access public --registry=https://registry.npmjs.org/
+      - name: Wait for the published package
+        run: node .github/scripts/release.mjs verify
+
+  github-release:
+    needs: publish
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - name: Create GitHub release
+        env:
+          GH_TOKEN: ${{ github.token }}
+          NOTES: ${{ needs.publish.outputs.notes }}
+        run: |
+          if gh release view "$GITHUB_REF_NAME" --repo "$GITHUB_REPOSITORY" >/dev/null; then
+            echo "Release already exists for $GITHUB_REF_NAME"
+            exit 0
+          fi
+          printf '%s\n' "$NOTES" | gh release create "$GITHUB_REF_NAME" \
+            --repo "$GITHUB_REPOSITORY" --verify-tag --title "$GITHUB_REF_NAME" --notes-file -
